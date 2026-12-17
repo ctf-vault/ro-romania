@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: null-ctf
+name: 'Null'
+country: RO
+organizer:
+  name: r0/dev/null
+  website: null
+website: https://ctf.r0devnull.team/
+description: Null is a capture-the-flag competition organised by r0/dev/null. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1336/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2901
+  url: https://ctftime.org/event/2901/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Null
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

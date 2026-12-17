@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: x-mas-ctf-2022
+competition_id: x-mas-ctf
+year: 2022
+name: X-MAS 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-12-16'
+  end: '2022-12-21'
+statistics:
+  participant_count: 121
+  challenge_count: null
+references:
+- title: CTFtime event 1787
+  url: https://ctftime.org/event/1787/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/X-MAS/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

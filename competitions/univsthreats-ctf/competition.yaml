@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: univsthreats-ctf
+name: UniVsThreats
+country: RO
+organizer:
+  name: UVT-CTF
+  website: null
+website: https://cybersec.uvt.ro/events/UniVsThreats26Quals/
+description: UniVsThreats is a capture-the-flag competition organised by UVT-CTF. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1267/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3092
+  url: https://ctftime.org/event/3092/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UniVsThreats
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

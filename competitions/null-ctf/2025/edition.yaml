@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: null-ctf-2025
+competition_id: null-ctf
+year: 2025
+name: Null 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-12-05'
+  end: '2025-12-07'
+statistics:
+  participant_count: 187
+  challenge_count: null
+references:
+- title: CTFtime event 2901
+  url: https://ctftime.org/event/2901/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Null/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

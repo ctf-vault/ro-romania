@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ctf-ac-2025
+competition_id: ctf-ac
+year: 2025
+name: CTF@AC 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-09-14'
+  end: '2025-09-15'
+statistics:
+  participant_count: 43
+  challenge_count: null
+references:
+- title: CTFtime event 2886
+  url: https://ctftime.org/event/2886/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CTF@AC/2025/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

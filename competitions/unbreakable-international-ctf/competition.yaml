@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: unbreakable-international-ctf
+name: UNbreakableInternational
+country: RO
+organizer:
+  name: bitsentinel
+  website: null
+website: https://app.cyber-edu.co/competition/unr26t-international
+description: UNbreakableInternational is a capture-the-flag competition organised by bitsentinel. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1064/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2297
+  url: https://ctftime.org/event/2297/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2739
+  url: https://ctftime.org/event/2739/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3172
+  url: https://ctftime.org/event/3172/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UNbreakableInternational
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

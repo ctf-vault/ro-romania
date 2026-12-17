@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: pwnthybytes-ctf
+name: PwnThyBytes
+country: RO
+organizer:
+  name: PwnThyBytes
+  website: null
+website: https://pwnthybytes.ro/
+description: PwnThyBytes is a capture-the-flag competition organised by PwnThyBytes. The archive contains 1 edition(s), from 2019 to 2019.
+metadata:
+  established_year: 2019
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/282/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 756
+  url: https://ctftime.org/event/756/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/PwnThyBytes
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.

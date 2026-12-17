@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: x-mas-ctf
+name: X-MAS
+country: RO
+organizer:
+  name: Hecării, Țuica și Păunii
+  website: null
+website: https://xmas.htsp.ro/
+description: X-MAS is a capture-the-flag competition organised by Hecării, Țuica și Păunii. The archive contains 4 edition(s), from 2018 to 2022.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/277/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 724
+  url: https://ctftime.org/event/724/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1209
+  url: https://ctftime.org/event/1209/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1520
+  url: https://ctftime.org/event/1520/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1787
+  url: https://ctftime.org/event/1787/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/X-MAS
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: unbreakable-international-ctf-2025
+competition_id: unbreakable-international-ctf
+year: 2025
+name: UNbreakableInternational 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-28'
+  end: '2025-03-28'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 2739
+  url: https://ctftime.org/event/2739/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UNbreakableInternational/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

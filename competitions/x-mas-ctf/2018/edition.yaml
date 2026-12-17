@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: x-mas-ctf-2018
+competition_id: x-mas-ctf
+year: 2018
+name: X-MAS 2018
+status: completed
+verification: verified
+dates:
+  start: '2018-12-14'
+  end: '2018-12-21'
+statistics:
+  participant_count: 146
+  challenge_count: null
+references:
+- title: CTFtime event 724
+  url: https://ctftime.org/event/724/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/X-MAS/2018
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

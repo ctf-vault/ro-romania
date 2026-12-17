@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: tfc-ctf-2022
+competition_id: tfc-ctf
+year: 2022
+name: TFC 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-07-29'
+  end: '2022-07-31'
+statistics:
+  participant_count: 161
+  challenge_count: null
+references:
+- title: CTFtime event 1647
+  url: https://ctftime.org/event/1647/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TFC/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

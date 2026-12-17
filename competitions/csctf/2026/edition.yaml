@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: csctf-2026
+competition_id: csctf
+year: 2026
+name: CSCTF 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-06'
+  end: '2026-11-08'
+statistics:
+  participant_count: 122
+  challenge_count: null
+references:
+- title: CTFtime event 3333
+  url: https://ctftime.org/event/3333/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/CSCTF/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

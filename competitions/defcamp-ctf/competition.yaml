@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: defcamp-ctf
+name: Defcamp
+country: RO
+organizer:
+  name: CCSIR.org
+  website: null
+website: https://dctf24-quals.cyber-edu.co/
+description: Defcamp is a capture-the-flag competition organised by CCSIR.org. The archive contains 5 edition(s), from 2018 to 2024.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/73/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 654
+  url: https://ctftime.org/event/654/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1182
+  url: https://ctftime.org/event/1182/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1560
+  url: https://ctftime.org/event/1560/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2106
+  url: https://ctftime.org/event/2106/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2480
+  url: https://ctftime.org/event/2480/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Defcamp
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

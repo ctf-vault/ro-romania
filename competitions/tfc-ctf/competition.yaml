@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: tfc-ctf
+name: TFC
+country: RO
+organizer:
+  name: The Few Chosen
+  website: null
+website: https://ctf.thefewchosen.com/
+description: TFC is a capture-the-flag competition organised by The Few Chosen. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/696/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1501
+  url: https://ctftime.org/event/1501/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1647
+  url: https://ctftime.org/event/1647/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2034
+  url: https://ctftime.org/event/2034/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2423
+  url: https://ctftime.org/event/2423/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2822
+  url: https://ctftime.org/event/2822/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TFC
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
